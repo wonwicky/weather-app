@@ -1,0 +1,63 @@
+body {
+  margin: 0;
+  font-family: "Inter", Arial, sans-serif;
+  background: #fafafa;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  color: #111;
+}
+
+.container {
+  width: 320px;
+  text-align: center;
+}
+
+h1 {
+  font-weight: 500;
+  margin-bottom: 25px;
+}
+
+.search-box {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 25px;
+}
+
+input {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  outline: none;
+  font-size: 14px;
+}
+
+button {
+  padding: 10px 14px;
+  border: none;
+  border-radius: 8px;
+  background: #111;
+  color: #fff;
+  cursor: pointer;
+  font-size: 14px;
+  transition: 0.25s;
+}
+
+button:hover {
+  background: #333;
+}
+
+.weather-card {
+  padding: 20px;
+  background: white;
+  border-radius: 12px;
+  border: 1px solid #ddd;
+  transition: opacity 0.4s;
+}
+
+.hidden {
+  opacity: 0;
+  pointer-events: none;
+}
